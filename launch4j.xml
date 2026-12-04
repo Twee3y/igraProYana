@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+    <dontWrapJar>false</dontWrapJar>
+    <headerType>gui</headerType>
+    <jar>A:\programming\OOP\k2s1\igraProYana\dist_jar\game.jar</jar>
+    <outfile>A:\programming\OOP\k2s1\igraProYana\SuarGame_Single.exe</outfile>
+    <errTitle>SuarGame</errTitle>
+    <cmdLine></cmdLine>
+    <chdir>.</chdir>
+    <priority>normal</priority>
+    <downloadUrl>https://www.java.com/download</downloadUrl>
+    <supportUrl></supportUrl>
+    <stayAlive>false</stayAlive>
+    <restartOnCrash>false</restartOnCrash>
+    <manifest></manifest>
+    <icon></icon>
+    <jre>
+        <path></path>
+        <minVersion>1.8.0</minVersion>
+        <maxVersion></maxVersion>
+        <requiresJdk>false</requiresJdk>
+        <requires64Bit>false</requires64Bit>
+    </jre>
+    <versionInfo>
+        <fileVersion>1.0.0.0</fileVersion>
+        <txtFileVersion>1.0</txtFileVersion>
+        <fileDescription>Suar Khasanovich vs Geese and Boss Yan</fileDescription>
+        <copyright>2026</copyright>
+        <productVersion>1.0.0.0</productVersion>
+        <txtProductVersion>1.0</txtProductVersion>
+        <productName>SuarGame</productName>
+        <companyName></companyName>
+        <internalName>SuarGame</internalName>
+        <originalFilename>SuarGame_Single.exe</originalFilename>
+    </versionInfo>
+</launch4jConfig>
